@@ -1,0 +1,9 @@
+metric,value,status
+sharpe_ratio,2.216882548880721,✓ ACHIEVED
+sortino_ratio,3.790482272860591,✓ GOOD
+calmar_ratio,3.6725691812189694,✓ GOOD
+annual_return,49.39646325427574,Above 40%
+annual_volatility,21.379780935262303,Controlled
+max_drawdown,-13.45011103041508,13.5%
+win_rate,61.53846153846154,61.5%
+profit_factor,1.6,1.60x
